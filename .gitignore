@@ -1,0 +1,27 @@
+# Environment & API Keys
+.env
+
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest / Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Pipeline State
+data/.ingested_state.json
+data/*.pdf
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
